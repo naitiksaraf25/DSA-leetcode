@@ -23,6 +23,7 @@
 | [0941-valid-mountain-array](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0941-valid-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1122-relative-sort-array](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1122-relative-sort-array) |
+| [1200-minimum-absolute-difference](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1200-minimum-absolute-difference) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1329-sort-the-matrix-diagonally](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1329-sort-the-matrix-diagonally) |
 | [1338-reduce-array-size-to-the-half](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1338-reduce-array-size-to-the-half) |
@@ -148,6 +149,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1122-relative-sort-array](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1122-relative-sort-array) |
+| [1200-minimum-absolute-difference](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1200-minimum-absolute-difference) |
 | [1329-sort-the-matrix-diagonally](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1329-sort-the-matrix-diagonally) |
 | [1338-reduce-array-size-to-the-half](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
