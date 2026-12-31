@@ -9,6 +9,7 @@
 | [0049-group-anagrams](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0049-group-anagrams) |
 | [0137-single-number-ii](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -307,6 +308,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0022-generate-parentheses) |
 | [0152-maximum-product-subarray](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0198-house-robber) |
 | [0678-valid-parenthesis-string](https://github.com/naitiksaraf25/DSA-leetcode/tree/master/0678-valid-parenthesis-string) |
 ## Backtracking
 |  |
